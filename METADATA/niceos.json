@@ -1,0 +1,115 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:perl-yaml-syck:perl-yaml-syck:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "gcc",
+      "make",
+      "perl",
+      "perl(Carp)",
+      "perl(Config)",
+      "perl(Data::Dumper)",
+      "perl(DynaLoader)",
+      "perl(Exporter)",
+      "perl(ExtUtils::MakeMaker)",
+      "perl(FindBin)",
+      "perl(IO::File)",
+      "perl(Storable)",
+      "perl(Test::More)",
+      "perl(Tie::Hash)",
+      "perl(XSLoader)",
+      "perl(constant)",
+      "perl(strict)",
+      "perl(utf8)",
+      "perl(vars)",
+      "perl(warnings)",
+      "perl-devel"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/perl-YAML-Syck@1.36-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "a4f8e35cd7534d0e1a709eef26276ca04a5882e1f105a5cac4d5f6594ebb2bce",
+  "metadata_format": 2,
+  "package_dir": "perl-YAML-Syck",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/perl-YAML-Syck.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "YAML-Syck-1.36.tar.gz",
+        "gost12": "cd74e231bd9a2116ac695919bddee9c33e4ddd785195b9343fc7d9f2a64a7cd0",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "YAML-Syck-1.36.tar.gz",
+        "remote_url": "https://cpan.metacpan.org/modules/by-module/YAML/YAML-Syck-1.36.tar.gz",
+        "sha256": "4dcd9d9b3b0ce3c65a2ff2b9b4c6fff8b649fdf243bfd7e1889543becdb91a52",
+        "size": 166124,
+        "token": "https://cpan.metacpan.org/modules/by-module/YAML/YAML-Syck-1.36.tar.gz",
+        "wanted": "YAML-Syck-1.36.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "1.36-1",
+    "gost12": "8ae649470bd1e880eeaab8145a46a093f96d1f2f15d7861c08d2e4ae339c054c",
+    "license": "GPL-2.0-or-later AND MIT",
+    "name_tag": "perl-YAML-Syck",
+    "preprocessed_sha256": "12523f58e1c7ab0c17ae118710550e9bd57d263a6aa9322d6ba0798e4f99d3e2",
+    "release": "1",
+    "sha256": "2c2bdfbe54607b9de422cc7cddd9a548089d8c4c75c763811b0834bcaf4ab16a",
+    "summary": "Fast, lightweight YAML loader and dumper",
+    "url": "https://metacpan.org/release/YAML-Syck",
+    "version": "1.36"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "cpan.metacpan.org",
+      "metacpan.org"
+    ]
+  }
+}

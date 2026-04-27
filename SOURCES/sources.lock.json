@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "YAML-Syck-1.36.tar.gz",
+      "gost12": "cd74e231bd9a2116ac695919bddee9c33e4ddd785195b9343fc7d9f2a64a7cd0",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "YAML-Syck-1.36.tar.gz",
+      "remote_url": "https://cpan.metacpan.org/modules/by-module/YAML/YAML-Syck-1.36.tar.gz",
+      "sha256": "4dcd9d9b3b0ce3c65a2ff2b9b4c6fff8b649fdf243bfd7e1889543becdb91a52",
+      "size": 166124,
+      "token": "https://cpan.metacpan.org/modules/by-module/YAML/YAML-Syck-1.36.tar.gz",
+      "wanted": "YAML-Syck-1.36.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "perl-YAML-Syck",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "1.36-1",
+    "name": "perl-YAML-Syck",
+    "release": "1",
+    "version": "1.36"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "perl-YAML-Syck.spec",
+    "gost12": "8ae649470bd1e880eeaab8145a46a093f96d1f2f15d7861c08d2e4ae339c054c",
+    "preprocessed_sha256": "12523f58e1c7ab0c17ae118710550e9bd57d263a6aa9322d6ba0798e4f99d3e2",
+    "sha256": "2c2bdfbe54607b9de422cc7cddd9a548089d8c4c75c763811b0834bcaf4ab16a"
+  }
+}

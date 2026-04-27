@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://metacpan.org/release/YAML-Syck"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-2.0-or-later AND MIT"
+          }
+        }
+      ],
+      "name": "perl-YAML-Syck",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "perl-YAML-Syck"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.36-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "2c2bdfbe54607b9de422cc7cddd9a548089d8c4c75c763811b0834bcaf4ab16a"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "a4f8e35cd7534d0e1a709eef26276ca04a5882e1f105a5cac4d5f6594ebb2bce"
+        }
+      ],
+      "purl": "pkg:rpm/perl-YAML-Syck@1.36-1",
+      "type": "library",
+      "version": "1.36-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "4dcd9d9b3b0ce3c65a2ff2b9b4c6fff8b649fdf243bfd7e1889543becdb91a52"
+        }
+      ],
+      "name": "YAML-Syck-1.36.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://cpan.metacpan.org/modules/by-module/YAML/YAML-Syck-1.36.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "YAML-Syck-1.36.tar.gz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://metacpan.org/release/YAML-Syck"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-2.0-or-later AND MIT"
+          }
+        }
+      ],
+      "name": "perl-YAML-Syck",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "perl-YAML-Syck"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.36-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "2c2bdfbe54607b9de422cc7cddd9a548089d8c4c75c763811b0834bcaf4ab16a"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "a4f8e35cd7534d0e1a709eef26276ca04a5882e1f105a5cac4d5f6594ebb2bce"
+        }
+      ],
+      "purl": "pkg:rpm/perl-YAML-Syck@1.36-1",
+      "type": "library",
+      "version": "1.36-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}
